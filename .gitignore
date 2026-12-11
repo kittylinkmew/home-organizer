@@ -1,0 +1,15 @@
+#python cache files
+__pycache__/
+*.pyc
+
+#virtual environment
+venv/
+.venv/
+
+#personal inventory data
+*.json
+*.db
+
+#OS folder metadata
+.DS_Store
+Thumbs.db
